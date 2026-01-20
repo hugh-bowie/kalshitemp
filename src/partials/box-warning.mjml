@@ -1,0 +1,10 @@
+<mj-section>
+  <mj-column border="2px black solid" padding="10px">
+    <mj-text align="center" font-weight="bold">
+      WARNING: RISK OF Lorem ipsum dolor sit amet.
+    </mj-text>
+    <mj-text font-weight="bold">
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe repellat totam aliquam tempora est adipisci vero rem perspiciatis fugiat? Natus iste quas fugit, mollitia assumenda!
+    </mj-text>
+  </mj-column>
+</mj-section>

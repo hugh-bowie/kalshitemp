@@ -1,0 +1,177 @@
+<mjml>
+  <mj-head>
+    <mj-breakpoint width="480px" />
+    <mj-attributes>
+      <mj-all font-family="arial" font-size="14px" color="#002554" line-height="1.5" />
+      <mj-include path="../partials/classes-may2021.mjml" />
+
+    </mj-attributes>
+    <mj-include path="../partials/styles.mjml" />
+    <mj-include path="../partials/list-item-style-0599.mjml" />
+    <mj-include path="../partials/outlook-list-item-fix.mjml" />
+    <mj-include path="../partials/hide-show-desktop.mjml" />
+    <mj-include path="../partials/mobile-center-style.mjml" />
+
+  </mj-head>
+
+  <mj-body>
+
+    <mj-section mj-class="pb-10" padding-top="30px">
+      <mj-column>
+        <mj-text css-class="dp-left" mj-class="f12 align-center pt-0">
+          <a href="https://yonsarx.com/#normal-chappy-isi" target="_blank">Important Safety Information</a>
+        </mj-text>
+      </mj-column>
+      <mj-column>
+        <mj-text css-class="dp-right" mj-class="f12 align-center pt-0">
+          <a href="https://yonsarx.com/pdfs/PI.pdf" target="_blank">Full Prescribing Information</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section mj-class="pt-0">
+      <mj-column>
+        <mj-image css-class="show-for-desktop" src="assets/PM-US-YON-0599_Header Image@2x.png" padding="0" alt="header image" />
+        <mj-image css-class="hide-for-desktop" src="assets/PM-US-YON-0599_Header Image_Mobile@2x.png" padding="0" alt="header image" />
+        <mj-spacer height="10px" />
+        <mj-image css-class="show-for-desktop" src="assets/0599-Desktop_Subheadline_1_Image@2x.png" alt="headline image" />
+        <mj-image css-class="hide-for-desktop" src="assets/0599-Mobile_Headline_1@2x.png" alt="headline image" />
+        <mj-text mj-class="pt-0">
+          <ul>
+            <li><strong>Increases active drug absorption</strong>—smaller particles than conventional agents, with bigger overall drug surface area</li>
+            <li><strong>Similar bioavailabiltiy</strong>—500 mg of YONSA<sup>&reg;</sup> provides similar bioavailability to the <nobr>1000 mg</nobr> dose of abiraterone acetate combined with a corticosteroid<sup>2</sup></li>
+            <li><strong>Consistent effect</strong>—low variability in blood drug levels with similar safety profile to other abiraterone acetates<sup>1,3</sup></li>
+          </ul>
+        </mj-text>
+        <mj-button mj-class="button2" href="http://yonsarep.com/?utm_source=Publisher048&utm_medium=Email&utm_campaign=EM1&utm_term=DF_2022">
+          FIND OUT WHY
+        </mj-button>
+        <mj-spacer height="10px" />
+        <mj-text mj-class="f16 text-bold color-teal pb-0">ADVERSE REACTIONS</mj-text>
+        <mj-text mj-class="pb-0">The most common adverse reactions (≥10%) are fatigue, joint swelling or discomfort, edema, hot flush, diarrhea, vomiting, cough, hypertension, dyspnea, urinary tract infection, and contusion.</mj-text>
+        <mj-text>The most common laboratory abnormalities (>20%) are anemia, elevated alkaline phosphatase, hypertriglyceridemia, lymphopenia, hypercholesterolemia, hyperglycemia, elevated AST, hypophosphatemia, elevated ALT, and hypokalemia.</mj-text>
+        <mj-text mj-class="f10">
+          AA=abiraterone acetate.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-wrapper mj-class="pt-0 pb-0" background-color="#F5F5F5">
+      <mj-section mj-class="pt-0 pb-0">
+        <mj-column>
+          <mj-image css-class="show-for-desktop" src="assets/0599-section-header-desktop.png" padding="0" alt="section header" />
+          <mj-image css-class="hide-for-desktop" src="assets/0599-section-header-mobile.png" padding="0" alt="section header" />
+        </mj-column>
+      </mj-section>
+
+      <mj-section mj-class="pt-0 pb-0" padding-left="50px">
+        <mj-column>
+          <mj-text>
+            <ul>
+              <li>The YONSA<sup>&reg;</sup> Co-Pay Program provides eligible commercially insured patients with a savings card and other resources to help pay for their prescription</li>
+              <li>Maximum benefit is $12,000 per calendar year and no more than $5,000 per prescription</li>
+            </ul>
+          </mj-text>
+          <mj-image css-class="show-for-desktop" mj-class="align-left" width="410px" src="assets/0599-Desktop_Subheadline_3_Image@2x.png" alt="subheader image" />
+          <mj-image css-class="hide-for-desktop" src="assets/Mobile_Headline_3@2x.png" alt="subheader image" />
+        </mj-column>
+      </mj-section>
+
+      <mj-section mj-class="pt-0 pb-0" padding-left="50px" direction="rtl">
+        <mj-column width="20%">
+          <mj-image mj-class="align-left" src="assets/0381-tricare.png" width="62px" alt="tricare logo" />
+        </mj-column>
+        <mj-column width="80%">
+          <mj-text css-class="para-right">TRICARE has designated YONSA<sup>&reg;</sup> as the only preferred branded abiraterone acetate on the Department of Defense’s Preferred CYP-17 inhibitor agent on the Uniform/TRICARE Formulary. YONSA<sup>&reg;</sup> is the only branded abiraterone acetate offered with the same co-pay as the generic formulation.</mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding-left="50px" mj-class="pt-0 pb-0">
+        <mj-column>
+          <mj-text mj-class="pt-0">YONSA<sup>&reg;</sup>, in combination with methylprednisolone, is the first and only micronized formulation of abiraterone acetate for the treatment of metastatic castration-resistant prostate cancer (mCRPC) with a Tier 1 co-pay.</mj-text>
+          <mj-text mj-class="pt-0">
+            <ul>
+              <li>Department of Defense Preferred CYP-17 Inhibitor agent on the Uniform/TRICARE Formulary<sup>4</sup></li>
+              <li>All new patients and current users of ZYTIGA<sup>&reg;</sup> (abiraterone acetate)/ generics are required to try YONSA<sup>&reg;</sup> first<sup>&dagger;</sup></li>
+            </ul>
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section mj-class="pt-0 pb-0">
+        <mj-column>
+          <mj-button mj-class="button2" href="http://yonsarx.com?utm_source=Publisher048&utm_medium=Email&utm_campaign=EM1&utm_term=DF_2022">
+            LEARN HOW
+          </mj-button>
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding-left="50px" mj-class="pt-0">
+        <mj-column>
+          <mj-spacer height="10px" />
+          <mj-table mj-class="f10">
+            <tr>
+              <td style="width:2px;vertical-align:top">&nbsp;</td>
+              <td>YONSA<sup>&reg;</sup> may not be interchangeable with other abiraterone acetate products. To avoid substitution errors and overdose, be aware that YONSA<sup>&reg;</sup> tablets may have different dosing and food effects than other abiraterone acetate products.<sup>1</sup>
+              </td>
+            </tr>
+            <tr height="8px">
+            <tr>
+              <td style="width:2px;vertical-align:top">*</td>
+              <td>To participate, eligible patients must present the YONSA<sup>&reg;</sup> co-pay card, along with a valid prescription, to their pharmacist. Enrollment is subject to the Eligibility Rules and Terms and Conditions. If you have any questions regarding Eligibility, the Terms and Conditions, or to discontinue participation, please call 1-855-984-6307 (8:00 am-8:00 pm EST, Monday-Friday). See full Terms and Conditions at YONSARx.com.
+              </td>
+            </tr>
+            <tr height="8px">
+            <tr>
+              <td style="width:2px;vertical-align:top"><sup>&dagger;</sup></td>
+              <td>Unless they have already tried YONSA<sup>&reg;</sup>, or they have or have had a contraindication, inadequate response, or adverse reaction to YONSA<sup>&reg;</sup> that is not expected to occur with the requested agent.<sup>4</sup>
+              </td>
+            </tr>
+          </mj-table>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <mj-include path="../partials/isi-may2021.mjml" />
+
+    <mj-section mj-class="p-0" padding-top="0" background-color="#00A5B5">
+      <mj-column padding-top="0">
+        <mj-text mj-class="isi-p text-bold" padding-top="0">
+          IF THIS EMAIL HAS REACHED YOU IN ERROR OR YOU NO LONGER WISH TO
+          RECEIVE YONSA<sup>&reg;</sup> EMAILS, <a href="#" target="_blank" style="color: white;">UNSUBSCRIBE</a> TO BE REMOVED FROM OUR
+          EMAILING LIST.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    </mj-wrapper>
+
+    <mj-wrapper mj-class="pt-0 pb-10" background-color="#002554">
+      <mj-section mj-class="pt-10 pb-0">
+        <mj-column>
+          <mj-text mj-class="f10 color-white">
+            <strong>References: 1.</strong>&nbsp;YONSA<sup>&reg;</sup> (abiraterone acetate) tablets [prescribing information]. Cranbury, NJ: Sun Pharmaceutical Industries, Inc.
+            <strong>2.</strong>&nbsp;Goldwater R, Hussaini A, Bosch B, Nemeth P. Comparison of a novel formulation of abiraterone acetate vs. the originator formulation in healthy male subjects: two randomized, open-label, crossover studies. <em>Clin Pharmacokinet.</em> 2017;56(7):803-813. Inc.
+            <strong>3.</strong>&nbsp;ZYTIGA<sup>&reg;</sup> [prescribing information]. Horsham, PA: Janssen Biotech, Inc.
+            <strong>4.</strong>&nbsp;The official website of the Military Health System. DoD Pharmacy & Therapeutic Committee. <a href="https://health.mil/About-MHS/OASDHA/Defense-Health-Agency/Operations/Pharmacy-Division/DoD-Pharmacy-and-Therapeutics-Committee-2021/Past-PT-Committee-Meetings/2019-PT-Meetings" style="text-decoration:none; color:#ffffff">https://health.mil/About-MHS/OASDHA/Defense-Health-Agency/Operations/Pharmacy-Division/DoD-Pharmacy-and-Therapeutics-Committee-2021/Past-PT-Committee-Meetings/2019-PT-Meetings</a>. February 6-7, 2019. Accessed January 13, 2022.
+          </mj-text>
+
+        </mj-column>
+      </mj-section>
+      <mj-section mj-class="pt-10" background-color="#002554">
+        <mj-column width="15%" padding-right="0" vertical-align="bottom">
+          <mj-image src="assets/sun-logo.png" alt="sun logo" width="70px" align="left" padding-right="0" />
+        </mj-column>
+        <mj-column width="85%" vertical-align="bottom">
+          <mj-text mj-class="f12 color-white align-left">
+            YONSA<sup>&reg;</sup> is a registered trademark of Sun Pharma Global FZE.<br />
+            All other trademarks are the property of their respective owners.<br />
+            ©2022 Sun Pharmaceutical Industries, Inc. All rights reserved.<br />
+            2 Independence Way, Princeton, NJ 08540 <br />
+            January 2022&nbsp;&nbsp;PM-US-YON-0599
+          </mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+  </mj-body>
+</mjml>

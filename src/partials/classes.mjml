@@ -1,0 +1,79 @@
+/* headers & body */
+<mj-class name="h1" font-size="18px" font-weight="bold" color="#002554" />
+<mj-class name="h2" font-size="18px" font-weight="bold" color="#F05E48" transform-text="uppercase" padding-bottom="0" />
+<mj-class name="h3" font-size="16px" font-weight="bold" color="#002554" align="center" />
+
+/*isi headers*/
+<mj-class name="isi-h1" font-size="16px" font-weight="bold" text-transform="uppercase" color="#002554" padding-bottom="0" padding-top="0" />
+<mj-class name="isi-h2" font-size="14px" font-weight="bold" text-transform="uppercase" color="#002554" padding-bottom="0" padding-top="0" />
+<mj-class name="isi-h3" font-size="14px" font-weight="bold" color="#002554" padding-bottom="0" padding-top="0" />
+<mj-class name="isi-p" font-size="14px" color="white" />
+
+/*icon text*/
+<mj-class name="icon-h1" font-size="20px" font-weight="bold" text-transform="uppercase" color="#435cc8" padding-bottom="0" align="center" />
+<mj-class name="unsub" font-weight="bold" text-transform="uppercase" />
+<mj-class name="icon-text" align="center" color="#00a3de" padding-left="20px" padding-right="20px" />
+
+/* font-size-class*/
+<mj-class name="f8" font-size="8px" />
+<mj-class name="f9" font-size="9px" />
+<mj-class name="f10" font-size="10px" />
+<mj-class name="f11" font-size="11px" />
+<mj-class name="f12" font-size="12px" />
+<mj-class name="f13" font-size="13px" />
+<mj-class name="f14" font-size="14px" />
+<mj-class name="f15" font-size="15px" />
+<mj-class name="f16" font-size="16px" />
+<mj-class name="f17" font-size="17px" />
+<mj-class name="f18" font-size="18px" />
+<mj-class name="f19" font-size="19px" />
+<mj-class name="f20" font-size="20px" />
+
+/* colors */
+<mj-class name="color-orange" color="#f58020" />
+<mj-class name="color-dblue" color="#002554" />
+<mj-class name="color-blue" color="#00a3de" />
+<mj-class name="color-white" color="white" />
+<mj-class name="color-teal" color="#00A7B5" />
+
+/* padding top */
+<mj-class name="pt-0" padding-top="0" />
+<mj-class name="pt-5" padding-top="5px" />
+<mj-class name="pt-10" padding-top="10px" />
+<mj-class name="pt-15" padding-top="15px" />
+<mj-class name="pt-20" padding-top="20px" />
+<mj-class name="pt-30" padding-top="30px" />
+
+/* padding-bottom */
+<mj-class name="pb-0" padding-bottom="0" />
+<mj-class name="pb-5" padding-bottom="5px" />
+<mj-class name="pb-10" padding-bottom="10px" />
+<mj-class name="pb-15" padding-bottom="15px" />
+<mj-class name="pb-20" padding-bottom="20px" />
+
+/*padding all*/
+<mj-class name="p-0" padding="0" />
+
+/* align */
+<mj-class name="align-center" align="center" />
+<mj-class name="align-left" align="left" />
+<mj-class name="align-right" align="right" />
+
+/*vertical align*/
+<mj-class name="va-top" vertical-align="top" />
+<mj-class name="va-mid" vertical-align="middle" />
+<mj-class name="va-bot" vertical-align="bottom" />
+
+/* Buttons */
+<mj-class name="button" font-size="19px" background-color="#bd823b" color="white" border-radius="0px" font-weight="bold" text-decoration="underline" line-height="1.2" inner-padding="20px 50px" />
+<mj-class name="button2" font-size="16px" background-color="#53bad5" color="white" border-radius="5px" font-weight="bold" text-decoration="underline" line-height="1.2" inner-padding="20px 50px" />
+
+/* outlines 1px solid red|black */
+<mj-class name="border-black" border="1px solid #000000" />
+<mj-class name="border-red" border="1px solid red" />
+
+/* misc */
+<mj-class name="footnote" font-size="12px" />
+<mj-class name="references" font-size="11px" color="white" />
+<mj-class name="finePrint" font-size="14px" />
+<mj-class name="bold" font-weight="bold" />

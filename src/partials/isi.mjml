@@ -1,0 +1,174 @@
+<mj-section padding="0" background-color="#00A5B5">
+  <mj-column>
+    <mj-text mj-class="isi-h1 pt-20">
+      <a id="ISI">INDICATION</a>
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    </mj-text>
+
+    <mj-text mj-class="isi-h3">
+      Important Administration Instructions
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      LOREM<sup>&reg;</sup> Dignissim diam quis enim lobortis scelerisque. Enim sit amet venenatis urna.
+    </mj-text>
+
+    <mj-text mj-class="isi-h1">
+      IMPORTANT SAFETY INFORMATION
+    </mj-text>
+
+    <mj-text mj-class="isi-h2 pt-10">
+      CONTRAINDICATIONS
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Lorem<sup>&reg;</sup>Dignissim convallis aenean et tortor at risus viverra adipiscing at.
+    </mj-text>
+
+    <mj-text mj-class="isi-h2">
+      WARNINGS AND PRECAUTIONS
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      <strong>
+        Ultricies integer quis auctor elit sed vulputate mi sit amet.
+      </strong>
+      LOREM<sup>&reg;</sup>ipsum dolor sit amet, consectetur adipiscing elit.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+    Dignissim diam quis enim lobortis scelerisque. Enim sit amet venenatis urna.
+      </mj-text> 
+      <mj-text mj-class="isi-p">
+        <strong>Lorem ipsum dolor :</strong> Enim sit amet venenatis urna. Dignissim convallis aenean et tortor at risus viverra adipiscing at.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      <strong>Hepatotoxicity:</strong> Enim sit amet venenatis urna. Dignissim convallis aenean et tortor at risus viverra adipiscing at.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Re-treatment with YONSA<sup>&reg;</sup> at a reduced dose
+      level may take place only after return of liver
+      function tests to the patient’s baseline or to AST
+      and ALT less than or equal to 2.5X ULN and total
+      bilirubin less than or equal to 1.5X ULN.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Permanently discontinue treatment with
+      abiraterone acetate for patients who develop a
+      concurrent elevation of ALT greater than 3 x
+      ULN and total bilirubin greater than 2 x ULN in
+      the absence of biliary obstruction or other
+      causes responsible for the concurrent elevation.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      The safety of YONSA<sup>&reg;</sup> re-treatment of patients
+      who develop AST or ALT greater than or equal
+      to 20X ULN and/or bilirubin greater than or
+      equal to 10X ULN is unknown.
+    </mj-text>
+
+    <mj-text mj-class="isi-h2">
+      ADVERSE REACTIONS
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      The most common adverse reactions (&ge;10%)
+      are fatigue, joint swelling or discomfort, edema,
+      hot flush, diarrhea, vomiting, cough,
+      hypertension, dyspnea, urinary tract infection
+      and contusion.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      The most common laboratory abnormalities
+      (&gt;20%) are anemia, elevated alkaline
+      phosphatase, hypertriglyceridemia,
+      lymphopenia, hypercholesterolemia,
+      hyperglycemia, elevated AST,
+      hypophosphatemia, elevated ALT and
+      hypokalemia.
+    </mj-text>
+
+    <mj-text mj-class="isi-h2">
+      DRUG INTERACTIONS
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Based on <em>in vitro</em> data, YONSA<sup>&reg;</sup> is a substrate
+      of CYP3A4. In a drug interaction trial, coadministration
+      of rifampin, a strong CYP3A4
+      inducer, decreased exposure of abiraterone by
+      55%. Avoid concomitant strong CYP3A4
+      inducers during YONSA<sup>&reg;</sup> treatment. If a strong
+      CYP3A4 inducer must be co-administered,
+      increase the YONSA<sup>&reg;</sup> dosing frequency only
+      during the co-administration period.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      Abiraterone is an inhibitor of the hepatic drug-metabolizing
+      enzymes CYP2D6 and CYP2C8.
+      Avoid coadministration of abiraterone acetate
+      with substrates of CYP2D6 with a narrow
+      therapeutic index (e.g., thioridazine). If
+      alternative treatments cannot be used, exercise
+      caution and consider a dose reduction of the
+      concomitant CYP2D6 substrate drug.
+    </mj-text>
+
+    <mj-text mj-class="isi-p">
+      In a CYP2C8 drug-drug interaction trial in
+      healthy subjects, the AUC of pioglitazone
+      (CYP2C8 substrate) was increased by 46%
+      when pioglitazone was given together with an
+      abiraterone acetate single dose equivalent to
+      YONSA<sup>&reg;</sup> 500 mg. Therefore, patients should be
+      monitored closely for signs of toxicity related to
+      a CYP2C8 substrate with a narrow therapeutic
+      index if used concomitantly with abiraterone
+      acetate.
+    </mj-text>
+
+    <mj-text mj-class="isi-h2">
+      USE IN SPECIFIC POPULATIONS
+    </mj-text>
+
+    <mj-text mj-class="isi-p pb-0">
+      <ul>
+        <li>
+          <strong>
+            Females and Males of Reproductive
+            Potential: Advise male patients with
+            female partners of reproductive potential
+            to use effective contraception.
+          </strong>
+        </li>
+        <li>
+          Do not use YONSA<sup>&reg;</sup> in patients with baseline
+          severe hepatic impairment
+          (Child-Pugh Class C).
+        </li>
+      </ul>
+    </mj-text>
+
+    <mj-text mj-class="isi-p text-bold">
+      To report SUSPECTED ADVERSE
+      REACTIONS, contact Sun Pharmaceutical
+      Industries, Inc. at 1&#8209;800&#8209;818&#8209;4555 or FDA at
+      1&#8209;800&#8209;FDA&#8209;1088 or <a href="https://www.fda.gov/medwatch" target="_blank" style="color: white;">www.fda.gov/medwatch</a>.
+    </mj-text>
+
+    <mj-text mj-class="isi-p text-bold">
+      Please see <a href="https://www.yonsarx.com/wp-content/uploads/2019/03/YonsaFullPrescribingInformation.pdf" target="_blank" style="color: white;">Full Prescribing Information</a>.
+    </mj-text>
+
+
+  </mj-column>
+</mj-section>

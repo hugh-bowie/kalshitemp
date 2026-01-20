@@ -1,0 +1,12 @@
+<mj-style inline="inline">
+  a {
+    color: #002554;
+  }
+
+  sup {
+    font-size: 65%;
+    vertical-align: top;
+    color: inherit;
+    mso-text-raise: 40%;
+  }
+</mj-style>
